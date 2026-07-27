@@ -201,13 +201,13 @@ The Power BI report consists of multiple interactive pages designed for business
 - Navigation Buttons
 - Tooltips
 - Custom DAX Measures
-  • Inventory Turnover
-  • Reorder Required  
-  • Forecast Error
-  • Forecast Accuracy
-  • Product Rank
-  • Store Rank
-  • Dynamic Titles
+  - Inventory Turnover
+  - Reorder Required
+  - Forecast Error
+  - Forecast Accuracy
+  - Product Rank
+  - Store Rank
+  - Dynamic Titles
 
 ### Dashboard Pages
 
