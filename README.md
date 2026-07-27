@@ -81,7 +81,7 @@ Retail-Inventory-Analytics/
 │   └── Retail_Store_Inventory.csv
 │
 ├── Images/
-│   ├── Dashboard_Overview.png
+│   ├── Executive_Summary.png
 │   ├── Inventory_Analysis.png
 │   ├── Sales_Analysis.png
 │   └── ...
