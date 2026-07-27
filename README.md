@@ -297,12 +297,6 @@ The dataset is **synthetically generated** and is intended for learning, portfol
 
 ---
 
-## 📄 License
-
-This project is created for educational and portfolio purposes.
-
----
-
 ## 👤 Author
 
 **Kainat Siddiqui**
